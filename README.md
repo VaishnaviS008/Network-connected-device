@@ -1,3 +1,6 @@
+// 
+
+// Thing speak entry.pdf contains the Cloud data interpretations
 # SmartPark Lite – IoT-Based Smart Parking Slot Availability Monitoring System
 # Project Overview
 SmartPark Lite is an IoT-based smart parking monitoring system developed using an ESP32 microcontroller and IR sensor modules.
