@@ -1,4 +1,4 @@
-// 
+_car_parking_with_OLED_and_THINGSPEAK_.ino contains the code of the project
 
 // Thing speak entry.pdf contains the Cloud data interpretations
 # SmartPark Lite – IoT-Based Smart Parking Slot Availability Monitoring System
